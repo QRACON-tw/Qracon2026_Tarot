@@ -71,14 +71,15 @@ PowerShell 建在根目錄：`$env:ASTRO_BASE_PATH = '/'; pnpm build`，用完 `
 
 ---
 
-## 狀態
+## 狀態（2026-12-23 會後整理）
+
+活動已於 2026-12-13 結束。網站仍在線上：https://qracon.entangletech.tw/2026/tarot/ ，由主站 repo（`QRACON-tw/2026`）的部署流程建置並掛在 `/2026/tarot/`，本 repo 沒有獨立的 Pages。
 
 | 項目 | 狀態 |
 | --- | --- |
-| 文案 v2.2 | 完成，**待物理校稿**（11/21 凍結） |
-| 網站計劃 v2.2 | 完成，**待 K1–K6 拍板** |
-| 素材需求 | 完成，**待設計組 11/18 確認墨底方向（A3）** |
-| 實作 | 抽牌頁、牌組頁與七張結果頁完成（插畫牌面已接入，字體牌保留為備援）；特效與行動裝置驗證見 `LOG.md`；OG ×9 已產生並接入。限動圖 ×7（`public/story/`）已產生，結果頁有「分享限動圖」dialog；首頁有今日紀錄「你今天抽到」；結果頁的「今日塔羅」區塊已就位，等行銷組提供文字（沒有文字就不顯示）。待辦：物理校稿簽核（K4）、主站入口 PR、今日塔羅文字（`docs/03-open-questions.md` Q11）、IG／LINE WebView 與限動圖分享的真機驗證 |
-| 部署 | K1 修訂（2026-11-20）：主站掛載。主站 workflow 建置本 repo 並掛到 `/2026/tarot/`（[QRACON-tw/2026#12](https://github.com/QRACON-tw/2026/pull/12)）；本 repo 只留 CI，無獨立 Pages |
+| 網站 | 抽牌頁、牌組頁、七張結果頁、OG ×9、限動圖 ×7、首頁今日紀錄都已上線 |
+| 主站入口 | 主站目前沒有任何連到塔羅的連結；只能直接輸入網址進入 |
+| 文件 | `docs/`、`LOG.md` 最後更新在 2026-11-23。物理校稿（K4）、今日塔羅文字（Q11）、IG／LINE WebView 真機驗證，活動前是否完成都沒有在 repo 留下紀錄，接手前請向當年的負責人確認 |
+| 相依套件 | `pnpm audit --prod` 有 2 個嚴重、15 個高度警告，全部來自 Astro 內部的建置工具（vite、devalue、svgo 等），不會送到瀏覽器；升級 Astro 後要重新建置並檢查畫面 |
 
-擋上線的決策見 `docs/03-open-questions.md`：K2 報名截止日、K3 上線日、K4 物理校稿者（K1 已修訂為主站掛載、K6 已定案：repo `QRACON-tw/Qracon2026_Tarot`、正式網址 `https://qracon.entangletech.tw/2026/tarot/`）。插畫排程不擋上線（字體牌為備援）。
+明年要沿用時，從 `docs/02-plan.md` 看設計與部署方式，文案在 `docs/01-copy-deck.md`。開發期的待決事項（K1–K6）記錄在 `docs/03-open-questions.md`，只供查歷史。
