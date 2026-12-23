@@ -1,2 +1,8 @@
 allowBuilds:
   esbuild: true
+# Security fixes for packages pulled in by Astro (svgo, unifont); remove once Astro ships them itself.
+overrides:
+  undici: ^8.12.2
+  source-map-js: ^1.2.2
+  domutils: ^4.1.0
+  css-what: ^8.1.0
