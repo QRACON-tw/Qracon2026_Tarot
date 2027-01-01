@@ -10,7 +10,7 @@ export const site = {
   description: '七張牌，七種量子態。抽一張，看你現在比較像哪一種。',
   dateLabel: '2026.12.13',
   registration: {
-    status: 'open' as RegistrationStatus,
+    status: 'closed' as RegistrationStatus,
     url: 'https://sqcs.kktix.cc/events/qracon2026',
   },
 } as const;
