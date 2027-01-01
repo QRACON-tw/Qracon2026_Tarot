@@ -27,6 +27,8 @@
 
 | 路徑 | 用途 | 來源 |
 | --- | --- | --- |
+| `README.md` | 專案說明：網站狀態、快速開始、指令、環境變數、部署、文件表、貢獻方式與授權範圍 | 新增 |
+| `LICENSE` | MIT License；不在 MIT 範圍內的內容與第三方元件列在 `README.md` 的「授權」段 | 新增 |
 | `package.json` | 套件與指令；名稱 `qracon-tarot-2026`，依賴與主站相同；`build:story` 指令產生七張限動圖（`scripts/build-story.mjs`，需 Google Chrome） | 改寫 |
 | `pnpm-lock.yaml` | 鎖檔，解析結果與主站一致 | 複製 |
 | `pnpm-workspace.yaml` | pnpm 12 的 `allowBuilds`（esbuild） | 複製 |
